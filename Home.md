@@ -1,6 +1,6 @@
-## FiftyLoops
+# FiftyLoops
 
-# What is it?
+## What is it?
 
 FiftyLoops gives you two things:
 
@@ -9,7 +9,7 @@ FiftyLoops gives you two things:
 
 The thread extension class will always execute the function it's given at least once.  There is a waitForDeath method which can be called to have another thread wait until the thread exits.
 
-# How do I use it?
+## How do I use it?
 
 Add www.jmlproductions.net/artifacts as a repository.
 
